@@ -1,0 +1,14 @@
+# AI Task Planner - Dependencies
+# Minimal LangGraph multi-agent setup
+
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+python-dotenv>=1.0.0
+
+# Optional: Web search tools
+langchain-community>=0.3.0
+duckduckgo-search>=6.0.0
+
+# Optional: Better output formatting
+rich>=13.0.0
